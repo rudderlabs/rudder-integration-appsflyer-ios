@@ -18,13 +18,16 @@ More information on RudderStack can be found [here](https://github.com/rudderlab
 1. Add [Appsflyer](https://www.appsflyer.com) as a destination in the [Dashboard](https://app.rudderstack.com/) and provide ```devKey``` and `appleAppId` from your iTunes profile.
 
 2. Rudder-Appsflyer is available through [**CocoaPods**](https://cocoapods.org) and [**Swift Package Manager (SPM)**](https://www.swift.org/package-manager/).
+
+> **Note:** CocoaPods trunk is read-only, so Rudder-Appsflyer is no longer published to CocoaPods. The versions already published there keep working. New features, fixes and maintenance releases ship only through Swift Package Manager. Use SPM, or move to it, to get the latest updates.
+
 ### CocoaPods
 ```ruby
 pod 'Rudder-Appsflyer'
 ```
 ### Swift Package Manager (SPM)
 
-You can also add the RudderStack iOS SDK via Swift Package Mangaer, via one of the following two ways:
+You can also add the RudderStack iOS SDK via Swift Package Manager, via one of the following two ways:
 
 * [Xcode](#xcode)
 * [Swift](#swift)
@@ -35,7 +38,7 @@ You can also add the RudderStack iOS SDK via Swift Package Mangaer, via one of t
 
 ![Adding a package](https://user-images.githubusercontent.com/59817155/140903027-286a1d64-f5d5-4041-9827-47b6cef76a46.png)
 
-* Enter the package repository (`git@github.com/rudderlabs/rudder-integration-appsflyer-ios.git`) in the search bar.
+* Enter the package repository (`https://github.com/rudderlabs/rudder-integration-appsflyer-ios.git`) in the search bar.
 
 * In **Dependency Rule**, select **Up to Next Major Version** and enter `4.1.0` as the value, as shown:
 
@@ -65,7 +68,7 @@ let package = Package(
     ],
     dependencies: [
         // Dependencies declare other packages that this package depends on.
-        .package(url: "git@github.com/rudderlabs/rudder-integration-appsflyer-ios.git", from: "4.1.0")
+        .package(url: "https://github.com/rudderlabs/rudder-integration-appsflyer-ios.git", from: "4.1.0")
     ],
     targets: [
         // Targets are the basic building blocks of a package. A target can define a module or a test suite.
